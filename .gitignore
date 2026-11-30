@@ -37,7 +37,7 @@ LAVIS/
 *.swo
 *~
 
-# Temporary scratch tests
-archive/test_outputs/
+# Presentation, Reports & Speech Notes Archive (Local only)
+archive/
 repo_code.txt
 train_check.txt

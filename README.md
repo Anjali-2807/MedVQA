@@ -4,8 +4,6 @@
 [![PyTorch 2.0+](https://img.shields.io/badge/PyTorch-2.0+-orange.svg)](https://pytorch.org/)
 [![License: Academic](https://img.shields.io/badge/License-Academic%20Research-green.svg)](LICENSE)
 [![SLAKE Accuracy](https://img.shields.io/badge/SLAKE%20Val-72.40%25-brightgreen.svg)]()
-[![Report](https://img.shields.io/badge/Report-50%20Pages%20PDF-purple.svg)](archive/report/PROJECT_REPORT_50_PAGES.pdf)
-[![Presentation](https://img.shields.io/badge/Presentation-22%20Slides%20PPTX-red.svg)](archive/presentation/PROJECT_PRESENTATION_KG_CMI.pptx)
 
 ---
 
@@ -78,24 +76,10 @@ Under rigorous 37-epoch training dynamics (45,510 optimization steps subject to 
 
 ---
 
-## 📁 Repository Structure & Deliverables
+## 📁 Repository Structure
 
 ```
 MedVQA/
-├── archive/
-│   ├── presentation/
-│   │   ├── PROJECT_PRESENTATION_KG_CMI.pptx     # Complete 22-slide defense presentation deck
-│   │   ├── PROJECT_PRESENTATION_KG_CMI.pdf      # Exported slide deck for evaluation
-│   │   └── build_22_slides_deck.py              # Automated python-pptx presentation compiler
-│   ├── presentation_and_speech_notes/
-│   │   ├── PRESENTATION_SPEECH_SCRIPT.md        # Verbatim 22-slide defense speech script
-│   │   ├── PRESENTATION_SPEECH_SCRIPT_SIMPLE.md # Simplified conversational speech notes
-│   │   └── LIVE_AND_NORMAL_TESTING_COMMANDS.md  # CLI demonstration command cheatsheet
-│   └── report/
-│       ├── PROJECT_REPORT_50_PAGES.pdf          # Full 50-page academic project dissertation
-│       ├── PROJECT_REPORT_50_PAGES.md           # Markdown thesis documentation
-│       ├── PROJECT_REPORT_15_PAGES.pdf          # Compact 16-page executive summary report
-│       └── build_50_pages_report.py             # ReportLab automated PDF builder
 ├── demo_samples/                                # Clinical test images (Radiopaedia, CT, MRI, TB)
 ├── figures/                                     # High-resolution architectural figures
 ├── m3ae/                                        # Core Bi-LR-CMM model architecture
@@ -154,15 +138,6 @@ python demo_inference.py --image demo_samples/brain_ct_sample15.jpg --question "
 # 5. Live Online Web URL Stream:
 python demo_inference.py --image "https://radiologyassistant.nl/assets/chest-x-ray-lung-disease/a50e9a848bc956_5a-NHL.jpg" --question "Is there any abnormality?"
 ```
-
----
-
-## 📚 Deliverable Documents & Downloads
-
-- 📄 **50-Page Academic Project Report:** [`archive/report/PROJECT_REPORT_50_PAGES.pdf`](archive/report/PROJECT_REPORT_50_PAGES.pdf)
-- 📊 **Project Presentation Deck (22 Slides):** [`archive/presentation/PROJECT_PRESENTATION_KG_CMI.pptx`](archive/presentation/PROJECT_PRESENTATION_KG_CMI.pptx)
-- 📑 **Presentation Slides (PDF):** [`archive/presentation/PROJECT_PRESENTATION_KG_CMI.pdf`](archive/presentation/PROJECT_PRESENTATION_KG_CMI.pdf)
-- 🎙️ **Defense Speech Script & Q&A Guide:** [`archive/presentation_and_speech_notes/PRESENTATION_SPEECH_SCRIPT.md`](archive/presentation_and_speech_notes/PRESENTATION_SPEECH_SCRIPT.md)
 
 ---
 
