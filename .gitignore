@@ -1,4 +1,3 @@
-cat > .gitignore <<'EOF'
 # Python environments
 venv/
 .venv/
@@ -9,44 +8,36 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Datasets
+# Datasets & Large Archives
 data/
 *.arrow
 *.zip
-
-# Model checkpoints and weights
-ckpts/
 downloaded/
+
+# Model checkpoints and weights (exceeds GitHub 100MB limit)
+ckpts/
 *.ckpt
 *.pth
 *.pt
 *.bin
 *.safetensors
 
-# Training outputs
+# Training outputs & logs
 result/
 wandb/
 lightning_logs/
 *.tfevents*
 
-# LAVIS: cloned and prepared by run_local_training.py
+# Cloned submodules / external repos
 LAVIS/
 
-# Secrets
-.env
-.env.*
-
-# OS files
+# OS & Editor temporary files
 .DS_Store
-
-# Generated files
-repo_code.txt
-
-# IDE
-.idea/
-
-EOF
-# Editor temporary files
 *.swp
 *.swo
 *~
+
+# Temporary scratch tests
+archive/test_outputs/
+repo_code.txt
+train_check.txt

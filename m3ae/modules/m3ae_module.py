@@ -20,8 +20,6 @@ from m3ae.modules.vision_encoders import swin_transformer as swin
 from m3ae.modules.vision_encoders.clip_model import build_model, adapt_position_encoding
 from m3ae.modules.vision_encoders.swin_helpers import swin_adapt_position_encoding
 
-from lavis.models.blip2_models.blip2_qformer import Blip2Qformer
-
 from transformers import RobertaTokenizerFast, DataCollatorForWholeWordMask, BatchEncoding
 from m3ae.modules.mambapy.mamba import Mamba, MambaConfig, AdaptiveKGFusion
 
@@ -115,7 +113,6 @@ class M3AETransformerSS(pl.LightningModule):
         self.organ_average = nn.Conv1d(self.organ_disease_feat_size, self.GAT_feat, 1)
         self.organ_average.apply(init_weights)
 
-        self.qformer = Blip2Qformer()
 
         mamba_config = MambaConfig(d_model=config["hidden_size"], n_layers=2)
         self.multi_modal_vision_mamba = Mamba(mamba_config)
